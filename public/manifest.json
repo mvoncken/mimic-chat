@@ -1,6 +1,7 @@
 {
   "name": "Mimic dice chat",
   "version": "0.1.0",
+  "author": "GM Sparks/mvoncken",
   "manifest_version": 1,
   "homepage_url": "https://mimic-chat.friendlymimic.com",
   "icon": "/icon.svg",
