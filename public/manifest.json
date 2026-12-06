@@ -5,7 +5,7 @@
   "manifest_version": 1,
   "homepage_url": "https://mimic-chat.friendlymimic.com",
   "icon": "/icon.svg",
-  "description": "Shared chat and dice log for your table. Shows rolls from Owl20, Dice Roller and more.",
+  "description": "Shared chat and dice log for your table. Shows rolls from Standard Dice Roller and more.",
   "action": {
     "title": "Mimic dice chat",
     "icon": "/action-icon.svg",
