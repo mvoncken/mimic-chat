@@ -112,11 +112,27 @@
   </ul>
 
   <h2>Dice</h2>
-  <p>Dice expressions are powered by <a href="https://github.com/BTMorton/dice_roller">dice-roller-parser</a> and support standard RPG notation.</p>
+  <p>Dice expressions are powered by <a href="https://github.com/BTMorton/dice_roller">dice-roller-parser</a>, which implements the <a href="https://help.roll20.net/hc/en-us/articles/360037773133-Dice-Reference#DiceReference-Roll20DiceSpecification">Roll20 dice specification</a>.</p>
   <ul>
     <li><strong>Inline</strong> — wrap anywhere in your message: <code>[2d6]</code> <code>[1d20+4]</code> <code>[2d20kh1+5]</code></li>
     <li><strong>Shortcut</strong> — type a bare expression with no spaces and it rolls immediately: <code>2d6</code> → <code>[2d6: 3 + 5] ➜ <strong>8</strong></code></li>
   </ul>
+  <p>Some Roll20 notation you can use:</p>
+  <table>
+    <tr><th>Notation</th><th>Meaning</th></tr>
+    <tr><td><code>4d6kh3</code> / <code>2d20kl1</code></td><td>Keep highest / lowest</td></tr>
+    <tr><td><code>4d6dl1</code> / <code>4d6dh1</code></td><td>Drop lowest / highest</td></tr>
+    <tr><td><code>3d6!</code></td><td>Exploding dice</td></tr>
+    <tr><td><code>3d6!!</code> / <code>3d6!p</code></td><td>Compounding / penetrating dice</td></tr>
+    <tr><td><code>2d6r1</code> / <code>2d6ro&lt;2</code></td><td>Reroll 1s / reroll once on 2 or less</td></tr>
+    <tr><td><code>5d10&gt;7</code></td><td>Count successes (7 or higher)</td></tr>
+    <tr><td><code>5d10&gt;7f1</code></td><td>Successes, minus failures on a 1</td></tr>
+    <tr><td><code>4dF</code></td><td>Fate / Fudge dice</td></tr>
+    <tr><td><code>1d20cs&gt;19</code> / <code>1d20cf&lt;2</code></td><td>Custom critical success / failure</td></tr>
+    <tr><td><code>{4d6kh3, 4d6kh3}</code></td><td>Group rolls</td></tr>
+    <tr><td><code>floor(1d20/2)</code></td><td>Math: <code>floor</code> <code>ceil</code> <code>round</code> <code>abs</code></td></tr>
+  </table>
+  <p class="hint">An inline roll is limited to 40 characters between the brackets.</p>
 
   <h2>Markdown</h2>
   <p>Messages support full CommonMark via <a href="https://marked.js.org">marked</a>.</p>
