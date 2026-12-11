@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mimic dice chat — About</title>
+  <title>Mimic dice chat — Player help</title>
   <style>
     :root {
       --bg: #1a1a2e;
@@ -76,38 +76,7 @@
 <div class="page">
 
   <h1>Mimic dice chat</h1>
-  <p class="tagline">Shared chat and dice log for <a href="https://owlbear.rodeo">Owlbear Rodeo</a></p>
-
-  <h2>Why it exists</h2>
-  <p>Roll20 and Foundry have a built-in chat panel that extensions publish dice rolls and events to. Owlbear Rodeo has no equivalent.</p>
-  <p>Mimic dice chat fills that gap: primarily a <strong>dice log</strong>, secondarily a chat. Your dice rolls appear here automatically.</p>
-
-  <hr>
-
-  <h2>Install</h2>
-  <p>Open Owlbear Rodeo → Extensions → Add extension URL:</p>
-  <code class="install-url">https://mimic-chat.friendlymimic.com/manifest.json</code>
-
-  <hr>
-
-  <h2>Publishing natively to Mimic dice chat</h2>
-  <p>These tools post directly into the Mimic dice chat log without any bridge:</p>
-  <ul>
-    <li><a href="https://owl20.uberdragon.org/">Owl20</a></li>
-    <li><a href="https://darklings-roller.friendlymimic.com/">ShadowDarklings Roller</a></li>
-  </ul>
-
-  <hr>
-
-  <h2>Dice bridges</h2>
-  <p>Mimic dice chat automatically picks up roll events from these extensions — no setup needed:</p>
-  <ul>
-    <li><a href="https://extensions.owlbear.rodeo/dice">Owlbear Rodeo Dice</a></li>
-    <li>Battle System Bones</li>
-    <li>Battle System Friends</li>
-  </ul>
-
-  <hr>
+  <p class="tagline">Player help · for setup and extension support, see the <a href="/">GM page</a></p>
 
   <h2 id="chat">Chat</h2>
   <p>Type in the input at the bottom of the panel and press <code>Enter</code> to send. Everyone in the room sees your message instantly.</p>
@@ -157,27 +126,9 @@
   <p>Paste a direct image URL ending in <code>.png</code> <code>.jpg</code> <code>.gif</code> <code>.webp</code> or <code>.svg</code> and it renders inline. Clicking opens the original in a new tab.</p>
   <p class="hint">Standard Markdown image syntax <code>![alt](url)</code> also works.</p>
 
-  <h2>GM-only messages</h2>
-  <p>Messages flagged <code>gmOnly: true</code> are silently hidden from non-GM players. A shield icon marks them in the GM's log.</p>
-
-  <hr>
-
-  <h2>Developer API</h2>
-  <p>Any OBR extension can post into the Mimic dice chat log using <code>OBR.broadcast.sendMessage</code>.</p>
-
-  <pre><code>OBR.broadcast.sendMessage(
-  'com.friendlymimic.mimic-chat/md',
-  {
-    md:     'The dungeon **rumbles**...',
-    title:  'Dungeon Master',
-    origin: 'com.yourext.yourext',
-    gmOnly: false,        // optional
-    id:     'unique-id',  // optional dedup key
-  },
-  { destination: 'ALL' }
-)</code></pre>
-
-  <p>See <a href="https://github.com/mvoncken/mimic-chat/blob/main/API-README.md">API-README.md</a> for the full channel reference including HTML, local-macro, and auto player-name channels.</p>
+  <h2>Macros</h2>
+  <p>Click the <strong>⚡</strong> icon to create and manage macros. Run one by typing <code>/name</code> in the chat input.</p>
+  <p class="hint">Macros are stored in your browser. Use the backup option in the macro panel to export or import them.</p>
 
   <div class="footer">Mimic dice chat · <a href="https://mimic-chat.friendlymimic.com">mimic-chat.friendlymimic.com</a> · <a href="https://github.com/mvoncken/mimic-chat">GitHub</a></div>
 </div>

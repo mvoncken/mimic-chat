@@ -11,10 +11,10 @@
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
   Access-Control-Allow-Origin: *
 
-/about.html
+/help.html
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
-/about
+/help
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
 /assets/*

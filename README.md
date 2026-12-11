@@ -36,6 +36,6 @@ Type `/h` in the chat input for an in-app help summary.
 
 ## Links
 
-- [About / documentation](https://mimic-chat.friendlymimic.com/about.html)
+- [Player help](https://mimic-chat.friendlymimic.com/help)
 - [GitHub](https://github.com/mvoncken/mimic-chat)
 - [Developer API](API-README.md)

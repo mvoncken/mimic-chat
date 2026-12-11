@@ -8,7 +8,7 @@ tags:
   - combat
   - automation
 manifest: https://mimic-chat.friendlymimic.com/manifest.json
-learn-more: https://mimic-chat.friendlymimic.com/about
+learn-more: https://mimic-chat.friendlymimic.com/
 ---
 
 # Mimic dice chat
@@ -31,7 +31,7 @@ Mimic dice chat fills that gap: primarily a **dice log**, secondarily a chat. Yo
 
 Open the chat from the toolbar. Type a message and press Enter, or type `/h` for a quick reference card.
 
-Full documentation: [mimic-chat.friendlymimic.com/about](https://mimic-chat.friendlymimic.com/about)
+Player help: [mimic-chat.friendlymimic.com/help](https://mimic-chat.friendlymimic.com/help)
 
 ## Credits
 

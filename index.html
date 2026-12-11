@@ -29,10 +29,11 @@
       justify-content: center;
       padding: 2rem 1rem;
     }
-    .page { max-width: 560px; width: 100%; text-align: center; }
+    .page { max-width: 680px; width: 100%; text-align: center; }
     .logo { width: 72px; height: 72px; margin-bottom: 1rem; }
     h1 { font-size: 2rem; color: var(--accent-light); margin-bottom: .25rem; }
-    .tagline { color: var(--text-muted); margin-bottom: 2rem; }
+    .tagline { color: var(--text-muted); margin-bottom: .5rem; }
+    .player-link { margin-bottom: 2rem; font-size: .95rem; }
     .install-label { font-size: .9rem; color: var(--text-muted); margin-bottom: .5rem; }
     .install {
       display: flex;
@@ -64,10 +65,22 @@
       white-space: nowrap;
     }
     .install button:hover { background: var(--accent-light); }
-    .why { text-align: left; margin: 0 auto 2rem; max-width: 420px; }
-    .why h2 { font-size: 1rem; color: var(--accent-light); margin-bottom: .5rem; }
-    .why p { margin-bottom: .5rem; }
-    ul { text-align: left; margin: 0 auto 2rem; max-width: 420px; padding-left: 1.25rem; }
+    .why, .doc { text-align: left; margin: 0 auto 2rem; }
+    .why h2, .doc h2 { font-size: 1rem; color: var(--accent-light); margin-bottom: .5rem; }
+    .why p, .doc p { margin-bottom: .5rem; }
+    .doc ul { margin: 0 0 .5rem; }
+    .doc code { font-family: monospace; font-size: .88em; color: var(--accent-light); }
+    .doc pre {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: .75rem 1rem;
+      overflow-x: auto;
+      margin-bottom: .5rem;
+      font-size: .85rem;
+    }
+    .doc pre code { color: var(--text); }
+    ul { text-align: left; margin: 0 auto 2rem; padding-left: 1.25rem; }
     li { padding: .15rem 0; }
     .links { display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap; }
     a { color: var(--accent-light); }
@@ -79,6 +92,7 @@
   <img class="logo" src="/icon.svg" alt="" />
   <h1>Mimic dice chat</h1>
   <p class="tagline">Shared chat and dice log for <a href="https://owlbear.rodeo">Owlbear Rodeo</a></p>
+  <p class="player-link">Player? See the <a href="/help">player help</a></p>
 
   <p class="install-label">Owlbear Rodeo → Extensions → Add extension URL</p>
   <div class="install">
@@ -99,8 +113,45 @@
     <li>Open API for other extensions</li>
   </ul>
 
+  <section class="doc">
+    <h2>Works with</h2>
+    <p>These post directly into the log:</p>
+    <ul>
+      <li><a href="https://owl20.uberdragon.org/">Owl20</a></li>
+      <li><a href="https://darklings-roller.friendlymimic.com/">ShadowDarklings Roller</a></li>
+    </ul>
+    <p>Rolls from these are picked up automatically, no setup needed:</p>
+    <ul>
+      <li><a href="https://extensions.owlbear.rodeo/dice">Owlbear Rodeo Dice</a></li>
+      <li>Battle System Bones</li>
+      <li>Battle System Friends</li>
+    </ul>
+  </section>
+
+  <section class="doc">
+    <h2>GM-only messages</h2>
+    <p>Messages flagged <code>gmOnly: true</code> are silently hidden from non-GM players. A shield icon marks them in the GM's log.</p>
+  </section>
+
+  <section class="doc" id="api">
+    <h2>Developer API</h2>
+    <p>Any OBR extension can post into the log using <code>OBR.broadcast.sendMessage</code>:</p>
+    <pre><code>OBR.broadcast.sendMessage(
+  'com.friendlymimic.mimic-chat/md',
+  {
+    md:     'The dungeon **rumbles**...',
+    title:  'Dungeon Master',
+    origin: 'com.yourext.yourext',
+    gmOnly: false,        // optional
+    id:     'unique-id',  // optional dedup key
+  },
+  { destination: 'ALL' }
+)</code></pre>
+    <p>See <a href="https://github.com/mvoncken/mimic-chat/blob/main/API-README.md">API-README.md</a> for the full channel reference, including HTML, local-macro and auto player-name channels.</p>
+  </section>
+
   <nav class="links">
-    <a href="/about.html">Documentation</a>
+    <a href="/help">Player help</a>
     <a href="https://github.com/mvoncken/mimic-chat/blob/main/API-README.md">Developer API</a>
     <a href="https://github.com/mvoncken/mimic-chat">GitHub</a>
   </nav>
