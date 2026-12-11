@@ -35,4 +35,5 @@ Player help: [mimic-chat.friendlymimic.com/help](https://mimic-chat.friendlymimi
 
 ## Credits
 
-Dice rolling by [dice-roller-parser](https://github.com/BTMorton/dice_roller).
+- Dice rolling by [dice-roller-parser](https://github.com/BTMorton/dice_roller)
+- Markdown by [marked](https://marked.js.org)

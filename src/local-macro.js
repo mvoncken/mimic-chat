@@ -4,7 +4,7 @@ const roller = new DiceRoller()
 const renderer = new DiscordRollRenderer()
 
 export function processDice(msg) {
-  return msg.replace(/\[([^\]]{1,40})\]/g, (match, inner) => {
+  return msg.replace(/\[([^\]]+)\]/g, (match, inner) => {
     try {
       const result = roller.roll(inner.trim())
       // Collapse single-die groups: "(11 = 11) + 7" -> "11 + 7" (keeps crit/fail markers)
