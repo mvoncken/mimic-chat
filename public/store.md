@@ -5,7 +5,7 @@ author: GM Sparks (M. Voncken)
 image: https://mimic-chat.friendlymimic.com/screenshot-1.png
 icon: https://mimic-chat.friendlymimic.com/icon.svg
 tags:
-  - combat
+  - dice
   - automation
 manifest: https://mimic-chat.friendlymimic.com/manifest.json
 learn-more: https://mimic-chat.friendlymimic.com/
