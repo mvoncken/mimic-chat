@@ -13,11 +13,11 @@ learn-more: https://mimic-chat.friendlymimic.com/
 
 # Mimic dice chat
 
-## Why it exists
-
 Roll20 and Foundry have a built-in chat panel that extensions publish dice rolls and events to. Owlbear Rodeo has no equivalent.
 
 Mimic dice chat fills that gap: primarily a **dice log**, secondarily a chat. Your dice rolls appear here automatically.
+
+You can also directly roll dice with Roll20 notation, and save them as macros, including surrounding text.
 
 ![Mimic dice chat](https://mimic-chat.friendlymimic.com/screenshot-1.png)
 
