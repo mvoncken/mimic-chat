@@ -1,0 +1,38 @@
+---
+title: Mimic dice chat
+description: Shared chat and dice log for your table. Shows rolls from Standard Dice Roller and more.
+author: GM Sparks (M. Voncken)
+image: https://mimic-chat.friendlymimic.com/screenshot-1.png
+icon: https://mimic-chat.friendlymimic.com/icon.svg
+tags:
+  - combat
+  - automation
+manifest: https://mimic-chat.friendlymimic.com/manifest.json
+learn-more: https://mimic-chat.friendlymimic.com/about
+---
+
+# Mimic dice chat
+
+## Why it exists
+
+Roll20 and Foundry have a built-in chat panel that extensions publish dice rolls and events to. Owlbear Rodeo has no equivalent.
+
+Mimic dice chat fills that gap: primarily a **dice log**, secondarily a chat. Your dice rolls appear here automatically.
+
+## Features
+
+- Rolls from Owlbear Rodeo Dice, Owl20, Battle System Bones and Friends, and ShadowDarklings Roller show up automatically
+- Room chat with Markdown and images
+- Inline dice using the [Roll20 dice specification](https://help.roll20.net/hc/en-us/articles/360037773133-Dice-Reference#DiceReference-Roll20DiceSpecification): `[1d20+4]`, `[4d6kh3]`, `[5d10>7]`, or just type `2d6`
+- Macros: save a roll or message and run it with `/name`
+- Open API so any extension can post to the log, including GM-only messages that players don't see
+
+## How to use
+
+Open the chat from the toolbar. Type a message and press Enter, or type `/h` for a quick reference card.
+
+Full documentation: [mimic-chat.friendlymimic.com/about](https://mimic-chat.friendlymimic.com/about)
+
+## Credits
+
+Dice rolling by [dice-roller-parser](https://github.com/BTMorton/dice_roller).
