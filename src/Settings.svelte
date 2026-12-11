@@ -28,6 +28,12 @@
       onchange={e => update({ title: e.target.value })} />
   </label>
 
+  <label class="settings-row">
+    <span class="settings-label">Plain dice roller (debug)</span>
+    <input type="checkbox" checked={settings.plainDice}
+      onchange={e => update({ plainDice: e.target.checked })} />
+  </label>
+
   <label class="settings-row settings-row--col">
     <span class="settings-label">Intro text</span>
     <textarea class="settings-text" rows="3"

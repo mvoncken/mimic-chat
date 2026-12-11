@@ -74,7 +74,7 @@
       }
       const title = data.title ?? await OBR.player.getName()
       if (/^\d/.test(raw) && !raw.includes(' ')) raw = `[${raw}]`
-      OBR.broadcast.sendMessage(API_CHANNEL, { ...data, md: injectImages(processDice(raw)), title }, { destination: 'ALL' })
+      OBR.broadcast.sendMessage(API_CHANNEL, { ...data, md: injectImages(processDice(raw, { plain: settings.plainDice })), title }, { destination: 'ALL' })
     }))
 
     unsubs.push(OBR.broadcast.onMessage(LOCAL_CHANNEL, async ({ data }) => {

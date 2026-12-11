@@ -5,9 +5,9 @@ export const SETTINGS_KEY = 'com.friendlymimic.mimic-chat/settings'
 function load() {
   try {
     const s = JSON.parse(localStorage.getItem('mimic:settings') ?? '{}')
-    return { showInput: s.showInput ?? true, title: s.title ?? '', introText: s.introText ?? '' }
+    return { showInput: s.showInput ?? true, title: s.title ?? '', introText: s.introText ?? '', plainDice: s.plainDice ?? false }
   } catch {
-    return { showInput: true, title: '', introText: '' }
+    return { showInput: true, title: '', introText: '', plainDice: false }
   }
 }
 
@@ -19,6 +19,7 @@ export function applyRemote(remote) {
     showInput: remote.showInput ?? true,
     title: remote.title ?? '',
     introText: remote.introText ?? '',
+    plainDice: remote.plainDice ?? false,
   })
   saveSettings()
 }
