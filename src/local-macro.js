@@ -7,12 +7,12 @@ const renderer = new DiscordRollRenderer()
 // Everything in its grammar also works lowercase ("df" is still Fate), so lowercase it all.
 const lowercaseDice = (expr) => expr.toLowerCase()
 
-// plain: show the parser's own (Discord-style) output, only prefixed with the expression
-export function processDice(msg, { plain = false } = {}) {
+// discord: show the parser's own (Discord-style) output, only prefixed with the expression
+export function processDice(msg, { discord = false } = {}) {
   return msg.replace(/\[([^\]]+)\]/g, (match, inner) => {
     try {
       const result = roller.roll(lowercaseDice(inner.trim()))
-      if (plain) return `\`${inner.trim()}\`: ${renderer.render(result)}`
+      if (discord) return `\`${inner.trim()}\`: ${renderer.render(result)}`
       // Collapse single-die groups: "(11 = 11) + 7" -> "11 + 7" (keeps crit/fail markers)
       const rendered = renderer.render(result).replace(/\(([*~]*-?\d+[*~]*) = -?\d+\)/g, '$1')
       const eqIdx = rendered.lastIndexOf(' = ')

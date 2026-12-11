@@ -6,13 +6,13 @@ describe('processDice', () => {
     expect(processDice('[1d1+2]')).toBe('`1d1+2`: [**1** + 2] ➜ **3**')
   })
 
-  it('plain mode keeps the expression and shows the parser output as-is', () => {
-    expect(processDice('[1d1+2]', { plain: true })).toBe('`1d1+2`: (**1** = 1) + 2 = 3')
+  it('discord mode keeps the expression and shows the parser output as-is', () => {
+    expect(processDice('[1d1+2]', { discord: true })).toBe('`1d1+2`: (**1** = 1) + 2 = 3')
   })
 
   it('leaves text that is not dice unchanged', () => {
     expect(processDice('[not dice at all]')).toBe('[not dice at all]')
-    expect(processDice('[not dice at all]', { plain: true })).toBe('[not dice at all]')
+    expect(processDice('[not dice at all]', { discord: true })).toBe('[not dice at all]')
   })
 
   it('rolls uppercase dice', () => {

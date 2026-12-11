@@ -41,7 +41,7 @@ OBR.broadcast.sendMessage(
   {
     md:     'You hit for **12** damage.',  // required — Markdown string
     title:  'Goblin Slayer',              // required — sender name
-    origin: 'com.yourext.yourext',        // required — identifies your extension
+    origin: 'com.yourdomain.yourext',        // required — identifies your extension
     gmOnly: false,                        // optional — if true, only the GM sees it
     id:     'myext-action-42',            // optional — deduplication key
   },
@@ -55,7 +55,7 @@ OBR.broadcast.sendMessage(
 |---|---|---|---|
 | `md` | `string` | — | **Required.** Markdown content. Rendered with [marked](https://marked.js.org). |
 | `title` | `string` | — | **Required.** Displayed as the sender name above the message. |
-| `origin` | `string` | — | **Required.** Reverse-domain identifier for your extension (e.g. `com.yourext.yourext`). Not displayed; used for debugging and future filtering. |
+| `origin` | `string` | — | **Required.** Reverse-domain identifier for your extension (e.g. `com.yourdomain.yourext`). Not displayed; used for debugging and future filtering. |
 | `gmOnly` | `boolean` | `false` | When `true`, non-GM players silently drop the message. |
 | `id` | `string` | — | Optional deduplication key. If the same `id` is received more than once (e.g. because the extension has multiple layers and fires on each), only the first is shown. Omit when the message originates from a direct UI interaction — those don't duplicate. |
 
@@ -77,7 +77,7 @@ OBR.broadcast.sendMessage(
   'com.friendlymimic.mimic-chat/md-local',
   {
     md:     'I move to the door.',   // required — Markdown string
-    origin: 'com.yourext.yourext',  // required — identifies your extension
+    origin: 'com.yourdomain.yourext',  // required — identifies your extension
     title:  'Override Name',        // optional — omit to use the local player's name
   },
   { destination: 'LOCAL' }
@@ -98,7 +98,7 @@ OBR.broadcast.sendMessage(
   {
     md:     'I attack for [1d8+3] damage.',  // required — raw text with optional dice macros
     title:  'Fighter',                       // optional — defaults to local player name
-    origin: 'com.yourext.yourext',           // required — identifies your extension
+    origin: 'com.yourdomain.yourext',           // required — identifies your extension
   },
   { destination: 'LOCAL' }
 )
@@ -136,7 +136,7 @@ OBR.broadcast.sendMessage(
   {
     html:   '<strong>Critical hit!</strong> <em>12 damage.</em>',  // required — raw HTML string
     title:  'Goblin Slayer',                                        // required — sender name
-    origin: 'com.yourext.yourext',                                  // required
+    origin: 'com.yourdomain.yourext',                                  // required
     gmOnly: false,                                                   // optional
     id:     'myext-action-42',                                      // optional — deduplication key
   },

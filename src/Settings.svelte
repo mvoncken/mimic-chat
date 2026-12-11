@@ -29,9 +29,9 @@
   </label>
 
   <label class="settings-row">
-    <span class="settings-label">Plain dice roller (debug)</span>
-    <input type="checkbox" checked={settings.plainDice}
-      onchange={e => update({ plainDice: e.target.checked })} />
+    <span class="settings-label">Discord dice formatter (debug)</span>
+    <input type="checkbox" checked={settings.discordRoller}
+      onchange={e => update({ discordRoller: e.target.checked })} />
   </label>
 
   <label class="settings-row settings-row--col">
