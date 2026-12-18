@@ -22,7 +22,7 @@
   const seen = new Set()
   const actionIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="1em" height="1em" style="display:inline;vertical-align:middle;margin:0 2px"><rect x="18" y="22" width="64" height="38" rx="8" fill="none" stroke="currentColor" stroke-width="5"/><polygon points="28,60 18,78 44,60" fill="currentColor"/><rect x="26" y="33" width="28" height="4" rx="2" fill="currentColor" opacity="0.9"/><rect x="26" y="43" width="18" height="4" rx="2" fill="currentColor" opacity="0.6"/></svg>`
   const defaultIntro = `You can drag any action to another place, try it with the ${actionIcon} icon above!`
-  let entries = $state([{ type: 'info', text: settings.introText || defaultIntro }])
+  let entries = $state([{ type: 'info', text: `---\n\n${settings.introText || defaultIntro}` }])
   let scrollEl = $state(null)
 
   // show the notify icon for 1s; a new message restarts the timer
@@ -52,7 +52,7 @@
     if (!OBR.isAvailable) return
     await new Promise(resolve => OBR.onReady(resolve))
     const role = await OBR.player.getRole()
-    entries = [...entries, ...loadHistory()]
+    entries = [...loadHistory(), ...entries] // history above, intro stays at the bottom
 
     const unsubs = [await subscribePlayers()]
     unsubs.push(OBR.broadcast.onMessage(API_CHANNEL, ({ data, connectionId }) => {
