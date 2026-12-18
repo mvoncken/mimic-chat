@@ -23,7 +23,7 @@ You can also directly roll dice with Roll20 notation, and save them as macros, i
 
 ## Features
 
-- Rolls from Owlbear Rodeo Dice, Owl20, Battle System Bones and Friends, and ShadowDarklings Roller show up automatically
+- Rolls from Owlbear Rodeo Dice, Dice+, Owl20, Battle System Bones and Friends, and ShadowDarklings Roller show up automatically
 - Room chat with Markdown and images
 - Inline dice using the [Roll20 dice specification](https://help.roll20.net/hc/en-us/articles/360037773133-Dice-Reference#DiceReference-Roll20DiceSpecification): `[1d20+4]`, `[4d6kh3]`, `[5d10>7]`, or just type `2d6`
 - Macros: save a roll or message and run it with `/name`

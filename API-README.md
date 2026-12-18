@@ -157,4 +157,4 @@ All other fields (`title`, `origin`, `gmOnly`, `id`) behave identically to the `
 
 ## Built-in bridges
 
-Mimic dice chat automatically bridges several third-party extensions into the log. See [`src/extensions-bridge/`](src/extensions-bridge/) for the full list and implementation details.
+Mimic dice chat automatically bridges several third-party extensions into the log: Owlbear Rodeo Dice, Dice+, Battle System Bones and Battle System Friends. See [`src/extensions-bridge/`](src/extensions-bridge/) for the implementation details.

@@ -1,0 +1,843 @@
+[
+ {
+  "rollId": "roll_1797588673604_0c7d1s5",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588676128,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588673604_0c7d1s5",
+   "diceNotation": "3d10 + 5d100 + 8d8 + 11d6",
+   "totalValue": 399,
+   "rollSummary": "[9, 8, 4] 21 + [91, 79, 63, 62, 5] 300 + [6, 5, 5, 4, 4, 3, 3, 2] 32 + [6, 6, 5, 5, 5, 5, 5, 4, 3, 1, 1] 46 = 399 (instant)",
+   "groups": [
+    {
+     "diceType": "d10",
+     "dice": [
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d10", "faces": [4], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-0-0", "value": 4, "groupIndex": 0},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d10", "faces": [8], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-0-1", "value": 8, "groupIndex": 0},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d10", "faces": [9], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-0-2", "value": 9, "groupIndex": 0}
+     ],
+     "total": 21
+    },
+    {
+     "diceType": "d100",
+     "dice": [
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d100", "faces": [91], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-1-0", "value": 91, "groupIndex": 1},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d100", "faces": [79], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-1-1", "value": 79, "groupIndex": 1},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d100", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-1-2", "value": 5, "groupIndex": 1},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d100", "faces": [62], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-1-3", "value": 62, "groupIndex": 1},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d100", "faces": [63], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-1-4", "value": 63, "groupIndex": 1}
+     ],
+     "total": 300
+    },
+    {
+     "diceType": "d8",
+     "dice": [
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-0", "value": 5, "groupIndex": 2},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-1", "value": 5, "groupIndex": 2},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [4], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-2", "value": 4, "groupIndex": 2},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [3], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-3", "value": 3, "groupIndex": 2},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [6], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-4", "value": 6, "groupIndex": 2},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [2], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-5", "value": 2, "groupIndex": 2},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [4], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-6", "value": 4, "groupIndex": 2},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d8", "faces": [3], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-2-7", "value": 3, "groupIndex": 2}
+     ],
+     "total": 32
+    },
+    {
+     "diceType": "d6",
+     "dice": [
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [4], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-0", "value": 4, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-1", "value": 6, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-2", "value": 3, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [1], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-3", "value": 1, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-4", "value": 5, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-5", "value": 5, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-6", "value": 5, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-7", "value": 5, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [1], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-8", "value": 1, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-9", "value": 6, "groupIndex": 3},
+      {"rollId": "roll_1797588673604_0c7d1s5", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588673604_0c7d1s5-3-10", "value": 5, "groupIndex": 3}
+     ],
+     "total": 46
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797588685116_jao1ma6",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588685126,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588685116_jao1ma6",
+   "diceNotation": "2d10 + 2d100 + 4d8",
+   "totalValue": 63,
+   "rollSummary": "[7, 4] 11 + [22, 17] 39 + [4, 4, 4, 1] 13 = 63",
+   "groups": [
+    {
+     "diceType": "d10",
+     "dice": [
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797588685116_jao1ma6-d10-6", "rollId": "roll_1797588685116_jao1ma6", "value": 4, "kept": true, "groupIndex": 0},
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [7], "diceId": "roll_1797588685116_jao1ma6-d10-7", "rollId": "roll_1797588685116_jao1ma6", "value": 7, "kept": true, "groupIndex": 0}
+     ],
+     "total": 11
+    },
+    {
+     "diceType": "d100",
+     "dice": [
+      {"diceType": "d100", "diceStyle": "sharp", "faces": [22], "diceId": "d100-group-8", "rollId": "roll_1797588685116_jao1ma6", "value": 22, "kept": true, "groupIndex": 1},
+      {"diceType": "d100", "diceStyle": "sharp", "faces": [17], "diceId": "d100-group-11", "rollId": "roll_1797588685116_jao1ma6", "value": 17, "kept": true, "groupIndex": 1}
+     ],
+     "total": 39
+    },
+    {
+     "diceType": "d8",
+     "dice": [
+      {"diceType": "d8", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797588685116_jao1ma6-d8-14", "rollId": "roll_1797588685116_jao1ma6", "value": 4, "kept": true, "groupIndex": 2},
+      {"diceType": "d8", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797588685116_jao1ma6-d8-15", "rollId": "roll_1797588685116_jao1ma6", "value": 1, "kept": true, "groupIndex": 2},
+      {"diceType": "d8", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797588685116_jao1ma6-d8-16", "rollId": "roll_1797588685116_jao1ma6", "value": 4, "kept": true, "groupIndex": 2},
+      {"diceType": "d8", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797588685116_jao1ma6-d8-17", "rollId": "roll_1797588685116_jao1ma6", "value": 4, "kept": true, "groupIndex": 2}
+     ],
+     "total": 13
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797588703749_kka1qlb",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588703758,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588703749_kka1qlb",
+   "diceNotation": "1d20 + 1d12 + 1d10 + 1d100 + 1d8 + 2d6",
+   "totalValue": 108,
+   "rollSummary": "[2] 2 + [5] 5 + [7] 7 + [75] 75 + [7] 7 + [6, 6] 12 = 108",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [2], "diceId": "roll_1797588703749_kka1qlb-d20-18", "rollId": "roll_1797588703749_kka1qlb", "value": 2, "kept": true, "groupIndex": 0}
+     ],
+     "total": 2
+    },
+    {
+     "diceType": "d12",
+     "dice": [
+      {"diceType": "d12", "diceStyle": "sharp", "faces": [5], "diceId": "roll_1797588703749_kka1qlb-d12-19", "rollId": "roll_1797588703749_kka1qlb", "value": 5, "kept": true, "groupIndex": 1}
+     ],
+     "total": 5
+    },
+    {
+     "diceType": "d10",
+     "dice": [
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [7], "diceId": "roll_1797588703749_kka1qlb-d10-20", "rollId": "roll_1797588703749_kka1qlb", "value": 7, "kept": true, "groupIndex": 2}
+     ],
+     "total": 7
+    },
+    {
+     "diceType": "d100",
+     "dice": [
+      {"diceType": "d100", "diceStyle": "sharp", "faces": [75], "diceId": "d100-group-21", "rollId": "roll_1797588703749_kka1qlb", "value": 75, "kept": true, "groupIndex": 3}
+     ],
+     "total": 75
+    },
+    {
+     "diceType": "d8",
+     "dice": [
+      {"diceType": "d8", "diceStyle": "sharp", "faces": [7], "diceId": "roll_1797588703749_kka1qlb-d8-24", "rollId": "roll_1797588703749_kka1qlb", "value": 7, "kept": true, "groupIndex": 4}
+     ],
+     "total": 7
+    },
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [6], "diceId": "roll_1797588703749_kka1qlb-d6-25", "rollId": "roll_1797588703749_kka1qlb", "value": 6, "kept": true, "groupIndex": 5},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [6], "diceId": "roll_1797588703749_kka1qlb-d6-26", "rollId": "roll_1797588703749_kka1qlb", "value": 6, "kept": true, "groupIndex": 5}
+     ],
+     "total": 12
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797588733548_1tqfpbd",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588733686,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588733548_1tqfpbd",
+   "diceNotation": "5d20kh3",
+   "totalValue": 49,
+   "rollSummary": "[19, 19, 11] 49 = 49",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [19], "diceId": "roll_1797588733548_1tqfpbd-d20-27", "rollId": "roll_1797588733548_1tqfpbd", "value": 19, "kept": true, "groupIndex": 0},
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [11], "diceId": "roll_1797588733548_1tqfpbd-d20-28", "rollId": "roll_1797588733548_1tqfpbd", "value": 11, "kept": true, "groupIndex": 0},
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [5], "diceId": "roll_1797588733548_1tqfpbd-d20-29", "rollId": "roll_1797588733548_1tqfpbd", "value": 5, "kept": false, "groupIndex": 0},
+      {"diceType": "d20", "diceStyle": "sharp", "isAdvantage": true, "faces": [19], "diceId": "roll_1797588733548_1tqfpbd-d20-30", "rollId": "roll_1797588733548_1tqfpbd", "value": 19, "kept": true, "groupIndex": 0},
+      {"diceType": "d20", "diceStyle": "sharp", "isAdvantage": true, "faces": [4], "diceId": "roll_1797588733548_1tqfpbd-d20-31", "rollId": "roll_1797588733548_1tqfpbd", "value": 4, "kept": false, "groupIndex": 0}
+     ],
+     "total": 49
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797588753627_pyplcwb",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588756195,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588753627_pyplcwb",
+   "diceNotation": "3d11+9",
+   "totalValue": 34,
+   "rollSummary": "[11, 9, 5] 25 + 9 = 34 (simulated)",
+   "groups": [
+    {
+     "diceType": "d11",
+     "dice": [
+      {"rollId": "roll_1797588753627_pyplcwb", "diceType": "d11", "faces": [9], "kept": true, "diceId": "simulated-roll_1797588753627_pyplcwb-0-0", "value": 9, "groupIndex": 0},
+      {"rollId": "roll_1797588753627_pyplcwb", "diceType": "d11", "faces": [5], "kept": true, "diceId": "simulated-roll_1797588753627_pyplcwb-0-1", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797588753627_pyplcwb", "diceType": "d11", "faces": [11], "kept": true, "diceId": "simulated-roll_1797588753627_pyplcwb-0-2", "value": 11, "groupIndex": 0}
+     ],
+     "total": 25
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797588833515_l3j85p5",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588833599,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588833515_l3j85p5",
+   "diceNotation": "3d6!",
+   "totalValue": 8,
+   "rollSummary": "[5, 2, 1] 8 = 8",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [5], "diceId": "roll_1797588833515_l3j85p5-d6-32", "rollId": "roll_1797588833515_l3j85p5", "value": 5, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [2], "diceId": "roll_1797588833515_l3j85p5-d6-33", "rollId": "roll_1797588833515_l3j85p5", "value": 2, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797588833515_l3j85p5-d6-34", "rollId": "roll_1797588833515_l3j85p5", "value": 1, "kept": true, "groupIndex": 0}
+     ],
+     "total": 8
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797588857862_jgsfmoq",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588857876,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588857862_jgsfmoq",
+   "diceNotation": "2d6r1",
+   "totalValue": 10,
+   "rollSummary": "[6, 4] 10 = 10",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [6], "parentDieId": "roll_1797588857862_jgsfmoq-d6-35", "diceId": "roll_1797588857862_jgsfmoq-d6-35~r0", "rollId": "roll_1797588857862_jgsfmoq", "value": 6, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797588857862_jgsfmoq-d6-36", "rollId": "roll_1797588857862_jgsfmoq", "value": 4, "kept": true, "groupIndex": 0}
+     ],
+     "total": 10
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797588882208_lamfpl2",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "everyone",
+  "timestamp": 1797588882218,
+  "source": "dice-plus",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797588882208_lamfpl2",
+   "diceNotation": "1d100",
+   "totalValue": 21,
+   "rollSummary": "[21] 21 = 21",
+   "groups": [
+    {
+     "diceType": "d100",
+     "dice": [
+      {"diceType": "d100", "diceStyle": "sharp", "faces": [21], "diceId": "d100-group-37", "rollId": "roll_1797588882208_lamfpl2", "value": 21, "kept": true, "groupIndex": 0}
+     ],
+     "total": 21
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591240910_9zmdx3i",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591240919,
+  "source": "com.mimic-obr-ai",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797591240910_9zmdx3i",
+   "diceNotation": "2*2d6",
+   "totalValue": 4,
+   "rollSummary": "2 * [1, 1] 2 = 4",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591240910_9zmdx3i-d6-60", "rollId": "roll_1797591240910_9zmdx3i", "value": 1, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591240910_9zmdx3i-d6-61", "rollId": "roll_1797591240910_9zmdx3i", "value": 1, "kept": true, "groupIndex": 0}
+     ],
+     "total": 2
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591203615_8rbegd1",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591203620,
+  "source": "com.mimic-obr-ai",
+  "showResults": true,
+  "result": {
+   "rollId": "roll_1797591203615_8rbegd1",
+   "diceNotation": "2d20kh1-1d4",
+   "totalValue": -3,
+   "rollSummary": "[1] 1 - [4] 4 = -3",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591203615_8rbegd1-d20-57", "rollId": "roll_1797591203615_8rbegd1", "value": 1, "kept": true, "groupIndex": 0},
+      {"diceType": "d20", "diceStyle": "sharp", "isAdvantage": true, "faces": [1], "diceId": "roll_1797591203615_8rbegd1-d20-58", "rollId": "roll_1797591203615_8rbegd1", "value": 1, "kept": false, "groupIndex": 0}
+     ],
+     "total": 1
+    },
+    {
+     "diceType": "d4",
+     "dice": [
+      {"diceType": "d4", "diceStyle": "sharp", "isNegative": true, "faces": [4], "diceId": "roll_1797591203615_8rbegd1-d4-59", "rollId": "roll_1797591203615_8rbegd1", "value": 4, "kept": true, "groupIndex": 1}
+     ],
+     "total": 4,
+     "isNegative": true
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591716240_7ukpq5v",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591716248,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591716240_7ukpq5v",
+   "diceNotation": "(2d6, 1d12)kh1",
+   "totalValue": 7,
+   "rollSummary": "([6, 1] 7, [4] 4)kh1 = 7 = 7",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [6], "diceId": "roll_1797591716240_7ukpq5v-d6-62", "rollId": "roll_1797591716240_7ukpq5v", "value": 6, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591716240_7ukpq5v-d6-63", "rollId": "roll_1797591716240_7ukpq5v", "value": 1, "kept": true, "groupIndex": 0}
+     ],
+     "total": 7
+    },
+    {
+     "diceType": "d12",
+     "dice": [
+      {"diceType": "d12", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797591716240_7ukpq5v-d12-64", "rollId": "roll_1797591716240_7ukpq5v", "value": 4, "kept": false, "groupIndex": 1, "groupDropped": true}
+     ],
+     "total": 4
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591731324_6udyoth",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591731333,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591731324_6udyoth",
+   "diceNotation": "1d12, 2d6, 2d20kh1",
+   "totalValue": 25,
+   "rollSummary": "[6] 6 = 6 | [2, 1] 3 = 3 | [16] 16 = 16",
+   "groups": [
+    {
+     "diceType": "d12",
+     "dice": [
+      {"diceType": "d12", "diceStyle": "sharp", "faces": [6], "diceId": "roll_1797591731324_6udyoth-d12-65", "rollId": "roll_1797591731324_6udyoth", "value": 6, "kept": true, "groupIndex": 0}
+     ],
+     "total": 6
+    },
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591731324_6udyoth-d6-66", "rollId": "roll_1797591731324_6udyoth", "value": 1, "kept": true, "groupIndex": 1},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [2], "diceId": "roll_1797591731324_6udyoth-d6-67", "rollId": "roll_1797591731324_6udyoth", "value": 2, "kept": true, "groupIndex": 1}
+     ],
+     "total": 3
+    },
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [15], "diceId": "roll_1797591731324_6udyoth-d20-68", "rollId": "roll_1797591731324_6udyoth", "value": 15, "kept": false, "groupIndex": 2},
+      {"diceType": "d20", "diceStyle": "sharp", "isAdvantage": true, "faces": [16], "diceId": "roll_1797591731324_6udyoth-d20-69", "rollId": "roll_1797591731324_6udyoth", "value": 16, "kept": true, "groupIndex": 2}
+     ],
+     "total": 16
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591748012_d2xx42w",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591748017,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591748012_d2xx42w",
+   "diceNotation": "3#1d20+5",
+   "totalValue": 51,
+   "rollSummary": "[12] 12 + 5 = 17 | [10] 10 + 5 = 15 | [14] 14 + 5 = 19",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [12], "diceId": "roll_1797591748012_d2xx42w-d20-70", "rollId": "roll_1797591748012_d2xx42w", "value": 12, "kept": true, "groupIndex": 0}
+     ],
+     "total": 12
+    },
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [10], "diceId": "roll_1797591748012_d2xx42w-d20-71", "rollId": "roll_1797591748012_d2xx42w", "value": 10, "kept": true, "groupIndex": 1}
+     ],
+     "total": 10
+    },
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [14], "diceId": "roll_1797591748012_d2xx42w-d20-72", "rollId": "roll_1797591748012_d2xx42w", "value": 14, "kept": true, "groupIndex": 2}
+     ],
+     "total": 14
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591763485_hijodhu",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591763493,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591763485_hijodhu",
+   "diceNotation": "3d6 # Fire + 2d6 # Ice",
+   "totalValue": 16,
+   "rollSummary": "[4, 4, 2] 10 Fire + [3, 3] 6 Ice = 16",
+   "groups": [
+    {
+     "description": "Fire",
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797591763485_hijodhu-d6-73", "rollId": "roll_1797591763485_hijodhu", "value": 4, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [2], "diceId": "roll_1797591763485_hijodhu-d6-74", "rollId": "roll_1797591763485_hijodhu", "value": 2, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797591763485_hijodhu-d6-75", "rollId": "roll_1797591763485_hijodhu", "value": 4, "kept": true, "groupIndex": 0}
+     ],
+     "total": 10
+    },
+    {
+     "description": "Ice",
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [3], "diceId": "roll_1797591763485_hijodhu-d6-76", "rollId": "roll_1797591763485_hijodhu", "value": 3, "kept": true, "groupIndex": 1},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [3], "diceId": "roll_1797591763485_hijodhu-d6-77", "rollId": "roll_1797591763485_hijodhu", "value": 3, "kept": true, "groupIndex": 1}
+     ],
+     "total": 6
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591776256_gxcam41",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591776275,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591776256_gxcam41",
+   "diceNotation": "4d6dl1 # Ability Score",
+   "totalValue": 10,
+   "rollSummary": "[4, 4, 2] 10 Ability Score = 10",
+   "groups": [
+    {
+     "description": "Ability Score",
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [2], "diceId": "roll_1797591776256_gxcam41-d6-78", "rollId": "roll_1797591776256_gxcam41", "value": 2, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591776256_gxcam41-d6-79", "rollId": "roll_1797591776256_gxcam41", "value": 1, "kept": false, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797591776256_gxcam41-d6-80", "rollId": "roll_1797591776256_gxcam41", "value": 4, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "isAdvantage": true, "faces": [4], "diceId": "roll_1797591776256_gxcam41-d6-81", "rollId": "roll_1797591776256_gxcam41", "value": 4, "kept": true, "groupIndex": 0}
+     ],
+     "total": 10
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591784801_jpjash0",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591784807,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591784801_jpjash0",
+   "diceNotation": "4dF",
+   "totalValue": -3,
+   "rollSummary": "[0, -1, -1, -1] -3 = -3",
+   "groups": [
+    {
+     "diceType": "dF",
+     "dice": [
+      {"diceType": "dF", "diceStyle": "sharp", "faces": [1], "isFudge": true, "diceId": "roll_1797591784801_jpjash0-dF-82", "rollId": "roll_1797591784801_jpjash0", "value": -1, "kept": true, "groupIndex": 0, "fudgeRawFace": 1},
+      {"diceType": "dF", "diceStyle": "sharp", "faces": [4], "isFudge": true, "diceId": "roll_1797591784801_jpjash0-dF-83", "rollId": "roll_1797591784801_jpjash0", "value": -1, "kept": true, "groupIndex": 0, "fudgeRawFace": 4},
+      {"diceType": "dF", "diceStyle": "sharp", "faces": [5], "isFudge": true, "diceId": "roll_1797591784801_jpjash0-dF-84", "rollId": "roll_1797591784801_jpjash0", "value": 0, "kept": true, "groupIndex": 0, "fudgeRawFace": 5},
+      {"diceType": "dF", "diceStyle": "sharp", "faces": [4], "isFudge": true, "diceId": "roll_1797591784801_jpjash0-dF-85", "rollId": "roll_1797591784801_jpjash0", "value": -1, "kept": true, "groupIndex": 0, "fudgeRawFace": 4}
+     ],
+     "total": -3
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591799765_pqam42i",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591799778,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591799765_pqam42i",
+   "diceNotation": "5d10>=8",
+   "totalValue": 2,
+   "rollSummary": "[8*, 8*, 3, 3, 4] 2 = 2",
+   "groups": [
+    {
+     "diceType": "d10",
+     "dice": [
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [8], "diceId": "roll_1797591799765_pqam42i-d10-86", "rollId": "roll_1797591799765_pqam42i", "value": 8, "kept": true, "groupIndex": 0, "success": true},
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [8], "diceId": "roll_1797591799765_pqam42i-d10-87", "rollId": "roll_1797591799765_pqam42i", "value": 8, "kept": true, "groupIndex": 0, "success": true},
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [3], "diceId": "roll_1797591799765_pqam42i-d10-88", "rollId": "roll_1797591799765_pqam42i", "value": 3, "kept": true, "groupIndex": 0},
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [3], "diceId": "roll_1797591799765_pqam42i-d10-89", "rollId": "roll_1797591799765_pqam42i", "value": 3, "kept": true, "groupIndex": 0},
+      {"diceType": "d10", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797591799765_pqam42i-d10-90", "rollId": "roll_1797591799765_pqam42i", "value": 4, "kept": true, "groupIndex": 0}
+     ],
+     "total": 2,
+     "isPool": true
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591816001_doc86w9",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591816008,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591816001_doc86w9",
+   "diceNotation": "3d6!!",
+   "totalValue": 4,
+   "rollSummary": "[2, 1, 1] 4 = 4",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "isCompounding": true, "diceId": "roll_1797591816001_doc86w9-d6-91", "rollId": "roll_1797591816001_doc86w9", "value": 1, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [2], "isCompounding": true, "diceId": "roll_1797591816001_doc86w9-d6-92", "rollId": "roll_1797591816001_doc86w9", "value": 2, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "isCompounding": true, "diceId": "roll_1797591816001_doc86w9-d6-93", "rollId": "roll_1797591816001_doc86w9", "value": 1, "kept": true, "groupIndex": 0}
+     ],
+     "total": 4
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591828947_azwcxon",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591828965,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591828947_azwcxon",
+   "diceNotation": "4d6!",
+   "totalValue": 14,
+   "rollSummary": "[6, 4, 2, 1, 1] 14 = 14",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [6], "wasExploded": true, "diceId": "roll_1797591828947_azwcxon-d6-94", "rollId": "roll_1797591828947_azwcxon", "value": 6, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797591828947_azwcxon-d6-95", "rollId": "roll_1797591828947_azwcxon", "value": 4, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [2], "diceId": "roll_1797591828947_azwcxon-d6-96", "rollId": "roll_1797591828947_azwcxon", "value": 2, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591828947_azwcxon-d6-97", "rollId": "roll_1797591828947_azwcxon", "value": 1, "kept": true, "groupIndex": 0},
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [1], "fromExplosion": true, "parentDieId": "roll_1797591828947_azwcxon-d6-94", "diceId": "roll_1797591828947_azwcxon-d6-94~x0", "rollId": "roll_1797591828947_azwcxon", "value": 1, "kept": true, "groupIndex": 0}
+     ],
+     "total": 14
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591851553_wqvj82s",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591851559,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591851553_wqvj82s",
+   "diceNotation": "1d20+1d4-2",
+   "totalValue": 18,
+   "rollSummary": "[18] 18 + [2] 2 - 2 = 18",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [18], "diceId": "roll_1797591851553_wqvj82s-d20-98", "rollId": "roll_1797591851553_wqvj82s", "value": 18, "kept": true, "groupIndex": 0}
+     ],
+     "total": 18
+    },
+    {
+     "diceType": "d4",
+     "dice": [
+      {"diceType": "d4", "diceStyle": "sharp", "faces": [2], "diceId": "roll_1797591851553_wqvj82s-d4-99", "rollId": "roll_1797591851553_wqvj82s", "value": 2, "kept": true, "groupIndex": 1}
+     ],
+     "total": 2
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591864053_np438ph",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591864070,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591864053_np438ph",
+   "diceNotation": "(1d6+2)*2",
+   "totalValue": 10,
+   "rollSummary": "([3] 3 + 2) * 2 = 10",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"diceType": "d6", "diceStyle": "sharp", "faces": [3], "diceId": "roll_1797591864053_np438ph-d6-100", "rollId": "roll_1797591864053_np438ph", "value": 3, "kept": true, "groupIndex": 0}
+     ],
+     "total": 3
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591876322_w4d7ajf",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591876338,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591876322_w4d7ajf",
+   "diceNotation": "1d20/2",
+   "totalValue": 4,
+   "rollSummary": "[9] 9 / 2 = 4",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [9], "diceId": "roll_1797591876322_w4d7ajf-d20-101", "rollId": "roll_1797591876322_w4d7ajf", "value": 9, "kept": true, "groupIndex": 0}
+     ],
+     "total": 9
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591891057_eja4kdt",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591891073,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591891057_eja4kdt",
+   "diceNotation": "1d20min10",
+   "totalValue": 10,
+   "rollSummary": "[10] 10 = 10",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [7], "diceId": "roll_1797591891057_eja4kdt-d20-102", "rollId": "roll_1797591891057_eja4kdt", "value": 10, "kept": true, "groupIndex": 0, "wasMinimum": true}
+     ],
+     "total": 10
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591905822_iasdmgu",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591905829,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591905822_iasdmgu",
+   "diceNotation": "1d1",
+   "totalValue": 1,
+   "rollSummary": "[1] 1 = 1",
+   "groups": [
+    {
+     "diceType": "d1",
+     "dice": [
+      {"diceType": "d1", "diceStyle": "sharp", "faces": [1], "diceId": "roll_1797591905822_iasdmgu-d1-103", "rollId": "roll_1797591905822_iasdmgu", "value": 1, "kept": true, "groupIndex": 0}
+     ],
+     "total": 1
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591925340_o7d6v16",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591925351,
+  "source": "com.mimic-obr-ai",
+  "rollAs": "**Boss** <img src=x>",
+  "result": {
+   "rollId": "roll_1797591925340_o7d6v16",
+   "diceNotation": "1d20",
+   "totalValue": 4,
+   "rollSummary": "[4] 4 = 4",
+   "groups": [
+    {
+     "diceType": "d20",
+     "dice": [
+      {"diceType": "d20", "diceStyle": "sharp", "faces": [4], "diceId": "roll_1797591925340_o7d6v16-d20-104", "rollId": "roll_1797591925340_o7d6v16", "value": 4, "kept": true, "groupIndex": 0}
+     ],
+     "total": 4
+    }
+   ]
+  }
+ },
+ {
+  "rollId": "roll_1797591939744_1zmngsv",
+  "playerId": "4b358e84-aecd-4a0e-a551-22be03ee341c",
+  "playerName": "GM Sparks✨",
+  "rollTarget": "self",
+  "timestamp": 1797591943120,
+  "source": "com.mimic-obr-ai",
+  "result": {
+   "rollId": "roll_1797591939744_1zmngsv",
+   "diceNotation": "40d6",
+   "totalValue": 140,
+   "rollSummary": "[6, 6, 6, 6, 6, 6, 5, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1] 140 = 140 (instant)",
+   "groups": [
+    {
+     "diceType": "d6",
+     "dice": [
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-0", "value": 6, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-1", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-2", "value": 6, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-3", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-4", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [1], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-5", "value": 1, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-6", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [1], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-7", "value": 1, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [4], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-8", "value": 4, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-9", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-10", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-11", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [4], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-12", "value": 4, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-13", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-14", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-15", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-16", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-17", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-18", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-19", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-20", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-21", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-22", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-23", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [4], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-24", "value": 4, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-25", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-26", "value": 6, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-27", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [5], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-28", "value": 5, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-29", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-30", "value": 6, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [4], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-31", "value": 4, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-32", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-33", "value": 6, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-34", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-35", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [3], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-36", "value": 3, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [2], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-37", "value": 2, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [6], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-38", "value": 6, "groupIndex": 0},
+      {"rollId": "roll_1797591939744_1zmngsv", "diceType": "d6", "faces": [1], "kept": true, "diceId": "simulated-roll_1797591939744_1zmngsv-0-39", "value": 1, "groupIndex": 0}
+     ],
+     "total": 140
+    }
+   ]
+  }
+ }
+]
