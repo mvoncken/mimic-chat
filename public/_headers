@@ -1,3 +1,7 @@
+# Default: allow cross-origin access like Cloudflare Pages did.
+/*
+  Access-Control-Allow-Origin: *
+
 /app.html
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
 
@@ -9,7 +13,6 @@
 
 /manifest.json
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
-  Access-Control-Allow-Origin: *
 
 /help.html
   Cache-Control: no-store, no-cache, must-revalidate, max-age=0
