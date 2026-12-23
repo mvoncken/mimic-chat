@@ -112,8 +112,8 @@ Expressions are evaluated by [dice-roller-parser](https://github.com/BTMorton/di
 
 | Input | Example output |
 |---|---|
-| `[2d6]` | `[2d6: 3+5] = **8**` |
-| `[1d20+4]` | `[1d20+4: 17+4] = **21**` |
+| `[2d6]` | `2d6`&nbsp; [3, 5] ➜ **8** |
+| `[1d20+4]` | `1d20+4`&nbsp; [17 + 4] ➜ **21** |
 | A bare expression with no spaces (e.g. `2d6`) | auto-wrapped to `[2d6]` |
 
 Lines starting with `/r` trigger a local info message explaining the correct syntax, and are not forwarded.

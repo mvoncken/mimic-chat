@@ -185,7 +185,7 @@ body {
 .text.markdown strong { color: var(--primary-light); }
 .text.markdown em { opacity: 0.85; }
 .text.markdown code {
-    background: var(--background-default);
+    background: color-mix(in srgb, var(--text-primary) 16%, transparent); /* visible in both themes */
     border-radius: 3px;
     padding: 1px 4px;
     font-size: 0.88em;

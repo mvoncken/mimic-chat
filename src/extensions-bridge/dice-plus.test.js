@@ -20,14 +20,14 @@ const live = {
 
 describe('formatResult', () => {
   it('summary as is, its final "= total" as ➜ **total**', () => {
-    expect(formatResult(live.result)).toBe('`1d20`: [6] ➜ **6**')
+    expect(formatResult(live.result)).toBe('`1d20`&nbsp; [6] ➜ **6**')
   })
 
   it('missing or broken parts are ?', () => {
-    expect(formatResult({ diceNotation: '1d20' })).toBe('`1d20`: ? ➜ **?**')
-    expect(formatResult({ rollSummary: '[6] 6 = 6' })).toBe('`?`: [6] 6 = 6 ➜ **?**')
-    expect(formatResult({ diceNotation: 7, rollSummary: '' })).toBe('`?`: ? ➜ **?**')
-    expect(formatResult('1d20')).toBe('`?`: ? ➜ **?**')
+    expect(formatResult({ diceNotation: '1d20' })).toBe('`1d20`&nbsp; ? ➜ **?**')
+    expect(formatResult({ rollSummary: '[6] 6 = 6' })).toBe('`?`&nbsp; [6] 6 = 6 ➜ **?**')
+    expect(formatResult({ diceNotation: 7, rollSummary: '' })).toBe('`?`&nbsp; ? ➜ **?**')
+    expect(formatResult('1d20')).toBe('`?`&nbsp; ? ➜ **?**')
   })
 
   it('no result: no line', () => {
@@ -45,7 +45,7 @@ describe('processResult', () => {
   const target = (rollTarget) => ({ ...live, rollTarget })
 
   it('everyone: public, titled with the player name', async () => {
-    expect(await as(other, live)).toEqual({ title: 'GM Sparks✨', playerId: roller, md: '`1d20`: [6] ➜ **6**', gmOnly: false })
+    expect(await as(other, live)).toEqual({ title: 'GM Sparks✨', playerId: roller, md: '`1d20`&nbsp; [6] ➜ **6**', gmOnly: false })
     expect((await as(roller, live)).gmOnly).toBe(false)
   })
 
@@ -100,7 +100,7 @@ describe('live Dice+ rolls', () => {
     ['4dF', '[0, -1, -1, -1] ➜ **-3**'],
     ['5d10>=8', '[8*, 8*, 3, 3, 4] ➜ **2**'],                             // pool: total is the successes
   ])('%s', async (notation, summary) => {
-    expect(await md(notation)).toBe(`\`${notation}\`: ${summary}`)
+    expect(await md(notation)).toBe(`\`${notation}\`&nbsp; ${summary}`)
   })
 
   it('rollAs with markdown and HTML goes into the title as is (mimic-chat shows it as text)', async () => {

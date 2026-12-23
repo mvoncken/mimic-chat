@@ -15,7 +15,7 @@ const HIDDEN_TARGETS = ['dm', 'gm_only']
 /**
  * Renders the Dice+ result.rollSummary as one chat line, to keep it simple:
  *
- *   `3d11+9`:        [11, 9, 5] 25 + 9   ➜ **34**
+ *   `3d11+9`         [11, 9, 5] 25 + 9   ➜ **34**
  *   └diceNotation┘   └──rollSummary──┘   └total─┘
  *
  * - Notation: `result.diceNotation`.
@@ -44,7 +44,7 @@ export function formatResult(result) {
   const line = total === String(result.totalValue)
     ? `${shown} ➜ **${total}**`
     : `${summary} ➜ **${text(String(result.totalValue ?? ''))}**`
-  return `\`${text(result.diceNotation)}\`: ${line}`
+  return `\`${text(result.diceNotation)}\`&nbsp; ${line}`
 }
 
 // The chat message for this client, or null if it should not post.
