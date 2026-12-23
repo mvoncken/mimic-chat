@@ -1,5 +1,5 @@
 import OBR from '@owlbear-rodeo/sdk'
-import { LOCAL_MACRO_CHANNEL } from './channels.js'
+import { LOCAL_MACRO_CHANNEL, MIMIC_ORIGIN } from './channels.js'
 
 // Per player, global (not per room): macros follow the player across rooms.
 const MACROS_KEY = 'mimic:macros'
@@ -39,7 +39,7 @@ export function findMacro(name) {
 
 export function runMacro(body) {
   if (!body.trim() || !OBR.isAvailable) return
-  OBR.broadcast.sendMessage(LOCAL_MACRO_CHANNEL, { md: body.trim() }, { destination: 'LOCAL' })
+  OBR.broadcast.sendMessage(LOCAL_MACRO_CHANNEL, { md: body.trim(), origin: MIMIC_ORIGIN }, { destination: 'LOCAL' })
 }
 
 export function exportMacros() {

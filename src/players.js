@@ -1,15 +1,26 @@
 import OBR from '@owlbear-rodeo/sdk'
 
-// connectionId -> player color, so any broadcast can be colored by the client that sent it.
-const colors = new Map()
+// Player { name, color } by connectionId (the client that sent a broadcast) and by player id
+// (for messages naming their player, see playerOf). Both are unique ids, so one map does.
+const known = new Map()
+const setPlayer = (p) => { known.set(p.connectionId, p); known.set(p.id, p) }
 
 export async function subscribePlayers() {
-  const setSelf = (p) => colors.set(p.connectionId, p.color)
-  const setParty = (players) => players.forEach(p => colors.set(p.connectionId, p.color))
-  colors.set(await OBR.player.getConnectionId(), await OBR.player.getColor())
+  const setParty = (players) => players.forEach(setPlayer)
+  setPlayer({
+    id: await OBR.player.getId(),
+    connectionId: await OBR.player.getConnectionId(),
+    color: await OBR.player.getColor(),
+    name: await OBR.player.getName(),
+  })
   setParty(await OBR.party.getPlayers())
-  const unsubs = [OBR.player.onChange(setSelf), OBR.party.onChange(setParty)]
+  const unsubs = [OBR.player.onChange(setPlayer), OBR.party.onChange(setParty)]
   return () => unsubs.forEach(u => u())
 }
 
-export const colorOf = (connectionId) => colors.get(connectionId) ?? null
+// A given playerId wins over the sending client. Unknown player (or null): no color or name,
+// rather than the sender's, which would be wrong.
+export function playerOf(connectionId, playerId) {
+  const p = known.get(playerId === undefined ? connectionId : playerId)
+  return { color: p?.color ?? null, player: p?.name ?? null }
+}

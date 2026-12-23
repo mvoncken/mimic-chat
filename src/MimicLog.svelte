@@ -1,22 +1,13 @@
 <script>
   import { onMount, onDestroy, tick } from 'svelte'
   import OBR from '@owlbear-rodeo/sdk'
-  import { API_CHANNEL, LOCAL_MACRO_CHANNEL, LOCAL_CHANNEL, HTML_CHANNEL } from './channels.js'
+  import { API_CHANNEL, LOCAL_MACRO_CHANNEL, LOCAL_CHANNEL, HTML_CHANNEL, MIMIC_ORIGIN } from './channels.js'
   import { subscribeCustomSources } from './extensions-bridge/index.js'
   import { processDice, injectImages } from './local-macro.js'
-  import { marked } from 'marked'
-  import DOMPurify from 'dompurify'
+  import { renderMd, sanitize } from './render.js'
   import { settings } from './settings.svelte.js'
   import { loadHistory, saveToHistory } from './history.js'
-  import { subscribePlayers, colorOf } from './players.js'
-
-  marked.use({ breaks: true })
-
-  function renderMd(text) {
-    const html = marked.parse(text)
-    const single = html.match(/^<p>([\s\S]*?)<\/p>\n?$/)
-    return single ? single[1] : html
-  }
+  import { subscribePlayers, playerOf } from './players.js'
 
   const MAX = 200
   const seen = new Set()
@@ -41,9 +32,12 @@
     flashIcon()
   }
 
-  // show the sender bar only when the sender changes, like owl20
-  const groupKey = (e) => e && e.type !== 'info' ? `${e.gmOnly}|${e.sender}|${e.color}` : null
+  // show the sender bar only when the sender or origin changes
+  const groupKey = (e) => e && e.type !== 'info' ? `${e.gmOnly}|${e.sender}|${e.color}|${e.player}|${e.origin}` : null
   const isFirst = (i) => groupKey(entries[i]) !== groupKey(entries[i - 1])
+
+  // "bridge::com.missing-link-dev.dice-plus" -> "com.missing-link-dev"; without a "." the origin as is
+  const shortOrigin = (origin) => String(origin ?? '').match(/[^.:]+\.[^.]+/)?.[0] ?? origin
 
   // entries.length read creates the reactive dependency; tick() waits for DOM update
   $effect(() => { entries.length; tick().then(() => scrollEl && (scrollEl.scrollTop = scrollEl.scrollHeight)) })
@@ -57,19 +51,19 @@
     const unsubs = [await subscribePlayers()]
     unsubs.push(OBR.broadcast.onMessage(API_CHANNEL, ({ data, connectionId }) => {
       if (data.gmOnly && role !== 'GM') return
-      if (data.md) push({ type: 'md', sender: data.title ?? null, color: colorOf(connectionId), text: data.md, gmOnly: !!data.gmOnly }, data.id)
+      if (data.md) push({ type: 'md', sender: data.title ?? null, ...playerOf(connectionId, data.playerId), origin: data.origin ?? null, text: data.md, gmOnly: !!data.gmOnly }, data.id)
     }))
 
     // LOCAL_MACRO_CHANNEL: resolve dice macros locally, then re-broadcast on API_CHANNEL ::see API-README.md
     unsubs.push(OBR.broadcast.onMessage(LOCAL_MACRO_CHANNEL, async ({ data }) => {
       let raw = data.md ?? ''
       if (raw === '/h') {
-        OBR.broadcast.sendMessage(API_CHANNEL, { title: 'Mimic help', origin: 'com.friendlymimic.mimic-chat', md:
+        OBR.broadcast.sendMessage(API_CHANNEL, { title: 'Mimic help', origin: MIMIC_ORIGIN, md:
 `---\n**Dice inline** :: wrap in \`[]\`: \`[2d6]\` \`[2d6+3]\` \`[2d20kh1+5]\`\n**Dice shortcut** :: line starting with a number, no spaces: \`2d6\` → rolls immediately\n**Markdown** :: \`**bold**\` \`*italic*\` \`\`code\`\`\` \`# Heading\`\n**Images** :: paste a direct image URL (png/jpg/gif/webp/svg)\n**Multiline** :: Shift+Enter\n**History** :: Arrow Up / Down\n**Macros** :: ⚡ icon to manage, run with \`/name\`\n<a href="/help" target="_blank" rel="noopener noreferrer">Click here for the help page</a>\n---` }, { destination: 'LOCAL' })
         return
       }
       if (raw.startsWith('/r')) { // old Roll20/Discord habit; nudge the user
-        OBR.broadcast.sendMessage(API_CHANNEL, { md: 'Just type `2d6` etc ::no `/r` needed.', title: 'Mimic dice chat', origin: 'com.friendlymimic.mimic-chat' }, { destination: 'LOCAL' })
+        OBR.broadcast.sendMessage(API_CHANNEL, { md: 'Just type `2d6` etc ::no `/r` needed.', title: 'Mimic dice chat', origin: MIMIC_ORIGIN }, { destination: 'LOCAL' })
         return
       }
       const title = data.title ?? await OBR.player.getName()
@@ -84,7 +78,7 @@
 
     unsubs.push(OBR.broadcast.onMessage(HTML_CHANNEL, ({ data, connectionId }) => {
       if (data.gmOnly && role !== 'GM') return
-      push({ type: 'html', sender: data.title ?? null, color: colorOf(connectionId), text: DOMPurify.sanitize(data.html ?? '', { ADD_ATTR: ['target'] }), originClass: (data.origin ?? '').split('.').at(-1) || null, gmOnly: !!data.gmOnly }, data.id)
+      push({ type: 'html', sender: data.title ?? null, ...playerOf(connectionId, data.playerId), origin: data.origin ?? null, text: sanitize(data.html), originClass: (data.origin ?? '').split('.').at(-1) || null, gmOnly: !!data.gmOnly }, data.id)
     }))
 
     unsubs.push(await subscribeCustomSources())
@@ -96,7 +90,7 @@
   {#each entries as entry, i (i)}
     {#if entry.type !== 'info' && isFirst(i) && (entry.sender || entry.color || entry.gmOnly)}
       <div class="sender-bar">
-        {#if entry.color}<span class="player-dot" style="background-color:{entry.color}"></span>{/if}
+        {#if entry.color}<span class="player-dot" title={[entry.player, shortOrigin(entry.origin)].filter(Boolean).join(', ')} style="background-color:{entry.color}"></span>{/if}
         {#if entry.gmOnly}
           <span class="gm-only-wrap" title="GM only">
             <svg class="gm-only-icon" xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

@@ -44,6 +44,7 @@ OBR.broadcast.sendMessage(
     origin: 'com.yourdomain.yourext',        // required — identifies your extension
     gmOnly: false,                        // optional — if true, only the GM sees it
     id:     'myext-action-42',            // optional — deduplication key
+    playerId: rollerId,                   // optional — OBR player id whose color dot to show
   },
   { destination: 'ALL' }
 )
@@ -55,9 +56,10 @@ OBR.broadcast.sendMessage(
 |---|---|---|---|
 | `md` | `string` | — | **Required.** Markdown content. Rendered with [marked](https://marked.js.org). |
 | `title` | `string` | — | **Required.** Displayed as the sender name above the message. |
-| `origin` | `string` | — | **Required.** Reverse-domain identifier for your extension (e.g. `com.yourdomain.yourext`). Not displayed; used for debugging and future filtering. |
+| `origin` | `string` | — | **Required.** Reverse-domain identifier for your extension (e.g. `com.yourdomain.yourext`). Its first two parts (`com.yourdomain`) show when hovering the sender's color dot. |
 | `gmOnly` | `boolean` | `false` | When `true`, non-GM players silently drop the message. |
 | `id` | `string` | — | Optional deduplication key. If the same `id` is received more than once (e.g. because the extension has multiple layers and fires on each), only the first is shown. Omit when the message originates from a direct UI interaction — those don't duplicate. |
+| `playerId` | `string` | the sending client's player | Optional OBR player id (`OBR.player.getId()`) whose color dot is shown. Only needed when a client posts on behalf of another player, e.g. when every client reposts a roll with `destination: 'LOCAL'`. No dot is shown if that player is not in the room. |
 
 ### Markdown support
 
@@ -151,7 +153,7 @@ OBR.broadcast.sendMessage(
 | `html` | `string` | — | **Required.** Raw HTML. Sanitized by [DOMPurify](https://github.com/cure53/DOMPurify) before display. |
 | `md` | — | — | Ignored. |
 
-All other fields (`title`, `origin`, `gmOnly`, `id`) behave identically to the `…/md` channel.
+All other fields (`title`, `origin`, `gmOnly`, `id`, `playerId`) behave identically to the `…/md` channel.
 
 ---
 

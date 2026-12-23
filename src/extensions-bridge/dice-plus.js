@@ -56,6 +56,7 @@ export async function processResult(data) {
   if (!md) return null
   return {
     title: data.rollAs || data.playerName,
+    playerId: data.playerId ?? null, // reposted LOCAL: without it the dot gets the viewer's color
     md,
     gmOnly: HIDDEN_TARGETS.includes(data.rollTarget) && !mine,
   }

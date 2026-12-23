@@ -45,8 +45,13 @@ describe('processResult', () => {
   const target = (rollTarget) => ({ ...live, rollTarget })
 
   it('everyone: public, titled with the player name', async () => {
-    expect(await as(other, live)).toEqual({ title: 'GM Sparks✨', md: '`1d20`: [6] ➜ **6**', gmOnly: false })
+    expect(await as(other, live)).toEqual({ title: 'GM Sparks✨', playerId: roller, md: '`1d20`: [6] ➜ **6**', gmOnly: false })
     expect((await as(roller, live)).gmOnly).toBe(false)
+  })
+
+  it('passes the roller on for the color dot, null when missing', async () => {
+    expect((await as(other, live)).playerId).toBe(roller)
+    expect((await as(other, { ...live, playerId: undefined })).playerId).toBe(null)
   })
 
   it('rollAs wins over the player name', async () => {
